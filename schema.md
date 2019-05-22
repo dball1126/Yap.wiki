@@ -59,6 +59,5 @@ Categories
 |column name| data type| details|
 |-----------|----------| --------
 |name       | string   | not null, indexed|
-|            |         | .  
 ---------------------------------------    
 index on name, unique true, |
