@@ -19,9 +19,15 @@ Businesses
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
 |name        | string   | not null|
-|Address     | string   | not null|
+|Address    | string   | not null|
+| city  | string | not null
+| state | string | not null
 |Phone number| string   | not null
 |Website     | string   | not null
+zipcode | integer | not null
+latitude | float | not null
+longitude | float | not null
+
 ----------
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
