@@ -27,12 +27,12 @@ Businesses
 | state | string | not null
 |Phone number| string   | not null
 |Website     | string   | not null
-zipcode | integer | not null
-latitude | float | not null
-longitude | float | not null
-category1 | integer | not null, indexed
-category2 | integer | allow null, indexed
-category3 | integer | allow null, indexed
+|zipcode | integer | not null
+|latitude | float | not null
+|longitude | float | not null
+|category1 | integer | not null, indexed
+|category2 | integer | allow null, indexed
+|category3 | integer | allow null, indexed
 ----------
 index on name, not null, index is unique
 index on three different categories
