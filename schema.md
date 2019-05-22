@@ -12,9 +12,11 @@ Users
 |created_at  | datetime | not null |
 | updated_at | datetime | not null |
 -----
-index on username, unique: true |
-index on email, unique: true |
-index on session_token, unique: true |
+index on username, unique: true 
+
+index on email, unique: true 
+
+index on session_token, unique: true 
 
 
 Businesses
@@ -34,8 +36,8 @@ Businesses
 |category2 | integer | allow null, indexed
 |category3 | integer | allow null, indexed
 ----------
-index on name, not null, index is unique |
-index on three different categories |
+index on name, not null, index is unique
+index on three different categories
 
 
 Reviews
