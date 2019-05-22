@@ -50,7 +50,8 @@ Reviews
 |business_id | integer  | not null, indexed
 |created_at  | datetime | not null, indexed
 |updated_at  | datetime | not null
-|picture     | string . | allow null
+|picture     | string   | allow null
+|rating.     | integer  | not null, indexed
 -------------------------------------- 
 index on user_id 
 
@@ -58,6 +59,7 @@ index on business_id
 
 index on user_id, created_at 
 
+index on rating
 Categories
 --------------------
 |column name| data type| details|
