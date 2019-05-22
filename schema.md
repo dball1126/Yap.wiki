@@ -13,7 +13,9 @@ Users
 | updated_at | datetime | not null |
 -----
 index on username, unique: true 
+
 index on email, unique: true 
+
 index on session_token, unique: true 
 
 
@@ -35,6 +37,7 @@ Businesses
 |category3 | integer | allow null, indexed
 ----------
 index on name, not null, index is unique
+
 index on three different categories
 
 
@@ -50,8 +53,11 @@ Reviews
 |picture     | string . | allow null
 -------------------------------------- 
 index on user_id 
+
 index on business_id 
+
 index on user_id, created_at 
+
 index on business_id, created_at 
 
 Categories
@@ -60,4 +66,5 @@ Categories
 |-----------|----------| --------
 |name       | string   | not null, indexed|
 ---------------------------------------    
+
 index on name, unique true, 
