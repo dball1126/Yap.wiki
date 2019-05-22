@@ -1,4 +1,4 @@
-|USERS|
+Users
 -------
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
@@ -9,18 +9,19 @@
 |password_digest|string | not null, indexed, unique|
 |created_at  | datetime | not null |
 | updated_at | datetime | not null |
+-----
 index on username, unique: true
 index on emai, unique: true
 index on session_token, unique: true
 
-|Businesses|
+Businesses
 ------------
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
 |name        | string   | not null|
 |Address     | string   | not null|
-|Phone number|
-|Website     | string   | allow null
+|Phone number| string   | not null
+|Website     | string   | not null
 ----------
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
