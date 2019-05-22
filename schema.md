@@ -58,8 +58,6 @@ index on business_id
 
 index on user_id, created_at 
 
-index on business_id, created_at 
-
 Categories
 --------------------
 |column name| data type| details|
