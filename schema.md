@@ -54,8 +54,9 @@ index on user_id, created_at |
 index on business_id, created_at |
 
 Categories
+--------------------
 |column name| data type| details|
-|---        |----      | -----
-|name       | string   | not null, indexed
---------
+|-----------|----------| --------
+|name       | string   | not null, indexed|
+--------    | .        | .      
 index on name, unique true, |
