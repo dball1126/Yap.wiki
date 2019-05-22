@@ -39,15 +39,16 @@ index on three different categories |
 
 
 Reviews
+------------------------------------
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
 |content     | text     | not null|
 |user_id     | integer  | not null, indexed
 |business_id | integer  | not null, indexed
 |created_at  | datetime | not null, indexed
-|updated_at  | datetime| not null
-|picture     | string| allow null
-----------
+|updated_at  | datetime | not null
+|picture     | string . | allow null
+-------------------------------------- 
 index on user_id |
 index on business_id |
 index on user_id, created_at |
@@ -58,5 +59,6 @@ Categories
 |column name| data type| details|
 |-----------|----------| --------
 |name       | string   | not null, indexed|
---------    | .        | .      
+|            |         | .  
+---------------------------------------    
 index on name, unique true, |
