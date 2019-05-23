@@ -42,7 +42,7 @@ Categories
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
 |name        | string   | not null, indexed|
-|business_id | integer  | not null, indexed
+|business_id | integer  | allow null, indexed
 |created_at  | datetime | not null
 |updated_at  | datetime | not null
 -------------------------------------- 
@@ -70,11 +70,4 @@ index on business_id
 index on user_id, created_at 
 
 index on rating
-Categories
---------------------
-|column name| data type| details|
-|-----------|----------| --------
-|name       | string   | not null, indexed|
----------------------------------------    
 
-index on name, unique true, 
