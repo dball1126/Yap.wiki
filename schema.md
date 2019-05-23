@@ -5,9 +5,7 @@ Users
 |id          | integer  | not null, primary key|
 |email       | string   | not null, indexed, uniqued|
 |username    | string   | not null, uniqued, indexed|
-|password    | string   | not null|
 |password_digest|string | not null, indexed, unique|
-|admin | boolean | default: false|
 |picture | string | allow null
 |created_at  | datetime | not null |
 | updated_at | datetime | not null |
@@ -32,13 +30,25 @@ Businesses
 |zipcode | integer | not null
 |latitude | float | not null
 |longitude | float | not null
-|category1 | integer | not null, indexed
-|category2 | integer | allow null, indexed
-|category3 | integer | allow null, indexed
-----------
+------------------------
 index on name, not null, index is unique
 
+index on [latitude, longitude] grouped together
+
 index on three different categories
+
+Categories
+------------------------------------
+|Column Name | Data Type| Details |
+| ---------- | -------- | ------- |
+|name        | string   | not null, indexed|
+|business_id | integer  | not null, indexed
+|created_at  | datetime | not null
+|updated_at  | datetime | not null
+-------------------------------------- 
+index on category name
+
+index on business_id
 
 
 Reviews
@@ -46,14 +56,14 @@ Reviews
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
 |content     | text     | not null|
-|user_id     | integer  | not null, indexed
+|author_id     | integer  | not null, indexed
 |business_id | integer  | not null, indexed
 |created_at  | datetime | not null, indexed
 |updated_at  | datetime | not null
 |picture     | string   | allow null
 |rating.     | integer  | not null, indexed
 -------------------------------------- 
-index on user_id 
+index on author_id 
 
 index on business_id 
 
