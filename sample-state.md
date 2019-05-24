@@ -1,4 +1,4 @@
-```js
+
 {
   entities: {
     businesses: {
@@ -7,18 +7,24 @@
         body: "Business 1",
         description: "small snippet",
         images: [11],
+        longitude: 37.774929,
+        latitude: -122.419328,
       },
       2: {
         id: 2,
         name: "Business 2",
         description: "small snippet",
         images: [25],
+        longitude: 37.774929,
+        latitude: -122.41923218,
       },
       3: {
         id: 3,
         name: "Business 3",
         description: "small snippet",
         images: [11],
+        longitude: 37.774929,
+        latitude: -122.41232418,
       }
     },
   }
@@ -53,21 +59,37 @@
     Reviews: {
       10: {
         id: 11,
+        body: 1,
         author_id: 1,
         image: 1,
       },
       11: {
         id: 25,
+        body: 1,
         author_id: 2,
         image: 1,
       },
       12: {
         id: 25,
+        body: 1,
         author_id: 3,
         image: 3,
       },
     }
   },
+  Business Categories: {
+      1: {
+        id: 1,
+        business_id: 1,
+        category_id: 2,
+      },
+      2: {
+        id: 2,
+        business_id: 1,
+        category_id: 2,
+
+      }
+    },
   ui: {
     loading: true/false
   },

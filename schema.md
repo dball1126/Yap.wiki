@@ -70,11 +70,20 @@ index on business_id
 index on user_id, created_at 
 
 index on rating
-Categories
+
+Business Categories
 --------------------
 |column name| data type| details|
 |-----------|----------| --------
-|name       | string   | not null, indexed|
+|id           | integer   | not null, indexed, primary key|
+|category_id   | integer   | not null, foreign key, indexed|
+|business_id  | integer   | not null, foreign key, indexed|
+|created_at  | datetime   | not null|
+|updated_at   | datetime   | not null|
 ---------------------------------------    
 
-index on name, unique true, 
+	category_id references categories table
+	business_id references business table
+	indexed category_id and business_id; the pair are unique
+	belongs to a business
+	belongs to a category
