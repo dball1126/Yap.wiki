@@ -30,7 +30,7 @@ Businesses
 |zipcode | integer | not null
 |latitude | float | not null
 |longitude | float | not null
-------------------------
+-----------
 index on name, not null, index is unique
 
 index on [latitude, longitude] grouped together

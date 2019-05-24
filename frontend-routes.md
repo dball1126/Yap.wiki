@@ -23,9 +23,9 @@ Root/App
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 Frontend Routes
-----------------------------
+----- --------- ----- ----- ----
 |Path        |	Component |Details|
---------------------------------
+------- ------------- -------- ----
 |/	         | Homepage	  | homepage
 |/login      |SessionForm | Form for log in|
 |/signup     | SessionForm|	Form for sign up|
@@ -35,4 +35,4 @@ Frontend Routes
 |/reviews/:reviewId/edit|ReviewForm|Edit review form|
 |/businesses| BusinessIndex|All businesses view|
 |/businesses/:businessId | businessShow | businessView|
----------------------------------------------------------
+------- ---------- ------------ --------- ----- ------ -------
