@@ -94,7 +94,10 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    User: ["Incorrect username/password combination"],
+    Session: ['invalid credentials'],
+    reviews: ['body is required, input field is invalid']
+
   },
   session: { currentUser }
 }
