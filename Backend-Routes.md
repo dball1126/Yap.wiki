@@ -15,7 +15,7 @@ Request | Path | Details
 `POST` | `/api/session` | Log in to user account
 `DELETE` | `/api/session` | Log out of user account
 
-### `restaurant`
+### `Businesses`
 Request | Path | Details
 ----------------|-----------|-----------------------
 `GET` | `/api/businesses` | Return all businesses that match specifications
