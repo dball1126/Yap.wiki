@@ -30,5 +30,5 @@ Path                       | Component         | Details
 `/reviews/new`             | ReviewForm        | Create review form
 `/reviews/:reviewId`       | ReviewShow        | Review view
 `/reviews/:reviewId/edit`  | ReviewForm        | Edit review form
-`/businesses`              | BusinessIndex     | All businesses view
 `/businesses/:businessId`  | BusinessShow      | Business view
+`/businesses/search`       | Search            | search page
