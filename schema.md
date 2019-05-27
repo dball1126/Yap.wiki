@@ -46,10 +46,7 @@ Categories
 |created_at  | datetime | not null
 |updated_at  | datetime | not null
 -------------------------------------- 
-index on category name
-
-index on business_id
-
+index on category name, unique true
 
 Reviews
 ------------------------------------
@@ -63,12 +60,7 @@ Reviews
 |picture     | string   | allow null
 |rating.     | integer  | not null, indexed
 -------------------------------------- 
-index on author_id 
-
-index on business_id 
-
-index on user_id, created_at 
-
+index on [author_id, business_id] 
 index on rating
 <<<<<<< HEAD
 
@@ -85,7 +77,7 @@ Business Categories
 
 	category_id references categories table
 	business_id references business table
-	indexed category_id and business_id; the pair are unique
+	indexed [category_id and business_id];the pair are unique
 	belongs to a business
 	belongs to a category
 =======
