@@ -16,7 +16,7 @@ Our components are organized as follows:
 ------------
    * FOOTER
 
-       * CREDITS
+       * CREDITS TO ALL
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
