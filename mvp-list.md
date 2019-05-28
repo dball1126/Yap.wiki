@@ -12,7 +12,7 @@ Yelp Clone, is a website where you can post reviews about businesses.
 ### 3. Business Page and basic features, 1 day(5/29/2019 - 5/30/2019
   + Users can view a business page
 
-### 4. Reviews, Categories, Associations, forms, 2 days(5/31/2019 - 6/1/2019)
+### 4. Reviews, 2 days(5/31/2019 - 6/1/2019)
   + Logged in users can post reviews and ratings about businesses
 
 ### 5. Maps, plotted map data, 2 days(6/2/2019 - 6/3/2019)
