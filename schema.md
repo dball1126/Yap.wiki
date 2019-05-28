@@ -77,4 +77,4 @@ Business Categories
 	indexed [category_id and business_id];the pair are unique
 	belongs to a business
 	belongs to a category
-=======
+
