@@ -28,5 +28,7 @@ Yelp Clone, is a website where you can post reviews about businesses.
 
 #Bonus
 #.8 Recent Activity by users
+
 #.9 User profile
+
 #.10 Business data on plotted points within the map page
