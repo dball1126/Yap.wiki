@@ -5,7 +5,7 @@ Users
 |id          | integer  | not null, primary key|
 |email       | string   | not null, indexed, uniqued|
 |username    | string   | not null, uniqued, indexed|
-|password_digest|string | not null, indexed, unique|
+|password_digest|string | not null, unique|
 |created_at  | datetime | not null |
 | updated_at | datetime | not null |
 -----
