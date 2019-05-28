@@ -5,7 +5,7 @@
       1: {
         id: 1,
         body: "Business 1",
-        description: "small snippet",
+        description: "chinese",
         images: [11],
         longitude: 37.774929,
         latitude: -122.419328,
@@ -13,18 +13,18 @@
       2: {
         id: 2,
         name: "Business 2",
-        description: "small snippet",
+        description: "pizza",
         images: [25],
         longitude: 37.774929,
-        latitude: -122.41923218,
+        latitude: -122.41934218,
       },
       3: {
         id: 3,
         name: "Business 3",
-        description: "small snippet",
+        description: "indian",
         images: [11],
         longitude: 37.774929,
-        latitude: -122.41232418,
+        latitude: -122.24232418,
       }
     },
   }
