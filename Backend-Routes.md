@@ -18,7 +18,7 @@ Request | Path | Details
 ### `Businesses`
 Request | Path | Details
 ----------------|-----------|-----------------------
-`GET` | `/api/businesses` | Return all businesses that match specifications
+`GET` | `/api/businesses` | Return all businesses that match specifications(search specifications)
 `GET` | `/api/business/:id` | Returns the business with matching id
 
 ### `reviews`
@@ -26,5 +26,5 @@ Request | Path | Details
 ----------------|-----------|-----------------------
 `GET` | `/api/business/:business_id/reviews` | Returns all reviews of a single business
 `POST` | `/api/business/:business_id/reviews` | Create new review for a business
-`PATCH` | `/api/reviews/:id` | Update review
-`DELETE` | `/api/reviews/:id` | Delete review
+`PATCH` | `/api/reviews/:id` | Update review | update a review for a business
+`DELETE` | `/api/reviews/:id` | Delete review | delete a review for a business
