@@ -6,7 +6,6 @@ Users
 |email       | string   | not null, indexed, uniqued|
 |username    | string   | not null, uniqued, indexed|
 |password_digest|string | not null, indexed, unique|
-|picture | string | allow null
 |created_at  | datetime | not null |
 | updated_at | datetime | not null |
 -----
@@ -42,7 +41,6 @@ Categories
 |Column Name | Data Type| Details |
 | ---------- | -------- | ------- |
 |name        | string   | not null, indexed|
-|business_id | integer  | allow null, indexed
 |created_at  | datetime | not null
 |updated_at  | datetime | not null
 -------------------------------------- 
@@ -57,7 +55,6 @@ Reviews
 |business_id | integer  | not null, indexed
 |created_at  | datetime | not null, indexed
 |updated_at  | datetime | not null
-|picture     | string   | allow null
 |rating.     | integer  | not null, indexed
 -------------------------------------- 
 index on [author_id, business_id] 
@@ -81,5 +78,3 @@ Business Categories
 	belongs to a business
 	belongs to a category
 =======
-
->>>>>>> 957aa2196cd48eb088758e1d081eb5e6ef010ee1
