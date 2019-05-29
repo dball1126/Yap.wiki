@@ -1,9 +1,9 @@
-Welcome to the yelp_clone wiki!
+Welcome to the Help wiki!
 
 
-# Yelp Clone Design Documents
+# Help Design Documents
 
-[Yelp Clone]()
+[Help]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
