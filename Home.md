@@ -1,9 +1,9 @@
-Welcome to the Help wiki!
+Welcome to the Yap wiki!
 
 
-# Help Design Documents
+# Yap Design Documents
 
-[Help]()
+[Yap]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
